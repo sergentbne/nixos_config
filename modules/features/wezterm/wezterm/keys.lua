@@ -37,5 +37,5 @@ return {
 	{ key = "&",         mods = "LEADER|SHIFT", action = act({ CloseCurrentTab = { confirm = true } }) },
 	{ key = "d",         mods = "LEADER",       action = act({ CloseCurrentPane = { confirm = true } }) },
 	{ key = "x",         mods = "LEADER",       action = act({ CloseCurrentPane = { confirm = true } }) },
-	{ key = "p",         mods = "LEADER",       action = act({ ActivateCopyMode = true }) },
+	{ key = "p",         mods = "LEADER",       action = act({ act.ActivateCopyMode }) },
 }
