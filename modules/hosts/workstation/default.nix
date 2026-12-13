@@ -13,6 +13,7 @@
       cups
       firefox
       waydroid
+      nix-nrf-dev
     ];
   };
 }
