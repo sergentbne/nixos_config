@@ -15,6 +15,7 @@
     serges-nvim = {
       url = "github:sergentbne/nvim-config/main";
     };
+    nix-nrf-dev.url = "github:qarnet/nix-nrf-dev";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

@@ -6,8 +6,7 @@
 {
   flake.nixosModules.waydroid = { config, pkgs, ... }: {
     virtualisation.waydroid.enable = true;
-    # virtualisation.waydroid.package =
-    #   if config.networking.nftables.enable then pkgs.waydroid-nftables else pkgs.waydroid;
+    virtualisation.waydroid.package = pkgs.waydroid-nftables;
 
   };
 }
