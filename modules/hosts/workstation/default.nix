@@ -12,6 +12,7 @@
       audio
       cups
       firefox
+      waydroid
     ];
   };
 }
